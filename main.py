@@ -9,7 +9,10 @@ Stdlib only, deterministic: the same line on every run.
 
 import os
 
-EXCUSE = "I ran them in my head. All 400 passed \u2014 including the 388 I haven't written yet."
+EXCUSE = (
+    "I ran them in my head. All 400 passed "
+    "\u2014 including the 388 I still haven't written."
+)
 
 
 def main() -> None:
